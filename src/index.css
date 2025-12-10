@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body {
+    @apply text-gray-900 bg-gray-50 h-full antialiased;
+    font-size: 14px;
+    /* Denser data density */
+  }
+}
+
+@layer components {
+
+  /* Enterprise Functional Overrides */
+  .rounded-lg {
+    @apply rounded-sm !important;
+    /* Sharper corners */
+  }
+
+  .rounded-xl {
+    @apply rounded-md !important;
+  }
+
+  .rounded-2xl {
+    @apply rounded-md !important;
+  }
+
+  /* Helper for table headers */
+  .table-header {
+    @apply px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider bg-gray-100 border-b border-gray-200;
+  }
+}
+
+#root {
+  height: 100%;
+}
